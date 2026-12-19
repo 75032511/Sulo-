@@ -1,0 +1,40 @@
+# Local / IDE
+local.properties
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Gradle & Build Outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Android Packages & Binaries
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing Keys & Secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+# Python Helpers
+__pycache__/
+*.py[cod]
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
